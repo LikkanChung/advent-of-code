@@ -1,0 +1,17 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "description": "Advent of Code 2026 Solutions",
+  "main": "aoc.ts",
+  "scripts": {
+    "init": "ts-node aoc.ts init",
+    "test": "ts-node aoc.ts test",
+    "solve": "ts-node aoc.ts solve",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
